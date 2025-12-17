@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistem Surat Desa Karang Baru</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* --- CSS KHUSUS UNTUK BAGIAN KKN --- */
+        .kkn-container {
+            margin-top: 50px;
+            padding: 0 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .kkn-card-long {
+            background: rgba(30, 41, 59, 0.5); 
+            border: 1px solid #334155;
+            border-radius: 20px;
+            padding: 30px;
+            width: 100%;
+            max-width: 1100px;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .kkn-card-long:hover {
+            transform: translateY(-5px);
+            border-color: #5b21b6;
+            background: rgba(30, 41, 59, 0.8);
+        }
+
+        .kkn-logo-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            min-width: 160px;
+            border-right: 1px solid #334155;
+            padding-right: 30px;
+        }
+
+        .kkn-logo-box i {
+            font-size: 3.5em;
+            color: #8b5cf6;
+            margin-bottom: 10px;
+        }
+
+        .kkn-logo-box span {
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: #fff;
+            font-size: 0.9em;
+            text-transform: uppercase;
+        }
+
+        .kkn-text h4 {
+            margin: 0 0 12px 0;
+            font-size: 1.6em;
+            color: #fff;
+            font-weight: 600;
+        }
+
+        .kkn-text p {
+            margin: 0;
+            color: #94a3b8;
+            line-height: 1.7;
+            font-size: 1em;
+        }
+
+        /* Responsif untuk HP */
+        @media (max-width: 768px) {
+            .kkn-card-long { 
+                flex-direction: column; 
+                text-align: center; 
+                padding: 40px 20px;
+            }
+            .kkn-logo-box {
+                border-right: none;
+                padding-right: 0;
+                margin-bottom: 20px;
+                border-bottom: 1px solid #334155;
+                padding-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Desa Karang Baru</div>
+    <nav>
+        <a href="#">Beranda</a>
+        <a href="#surat-desa">Layanan</a>
+        <a href="#">Cek Status</a>
+        <a href="#">Kontak</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="badge">Layanan Administrasi Digital</span>
+        <h1>Website <br> Surat Menyurat Desa</h1>
+        <p>
+            Website resmi Desa Karang Baru untuk pengajuan dan pengelolaan
+            surat administrasi masyarakat secara online, cepat, dan transparan.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="register.html" class="btn primary">Daftar Akun</a> 
+        </div>
+    </div>
+
+    <div class="hero-login">
+        <div class="auth-card">
+            <h3>Masuk ke Sistem</h3>
+            <form action="login.php" method="POST">
+                <input type="text" name="username_masyarakat" placeholder="NIK / Username" required>
+                <input type="password" name="password_masyarakat" placeholder="Password" required>
+                
+                <div class="login-actions">
+                    <button type="submit" name="submit_masyarakat" class="btn-login">Login</button>
+                    <a href="login.html" class="btn-social admin" title="Masuk sebagai Admin">🏛️ Admin</a>          
+                </div>      
+            </form>
+
+            <div class="divider">
+                <span>atau masuk dengan</span>
+            </div>
+
+            <button class="btn-social google">
+                <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google Icon">
+                Google
+            </button>
+        </div>
+    </div>
+</section> 
+
+<section id="surat-desa" class="layanan">
+    <div style="text-align: center; margin-bottom: 50px;">
+        <h2>Layanan Surat Menyurat</h2>
+        <p style="max-width: 800px; margin: 0 auto; color: #94a3b8;">
+            Sistem Surat Desa Karang Baru menyediakan berbagai kemudahan layanan administrasi desa dalam satu platform digital.
+        </p>
+    </div>
+
+    <div class="layanan-container">
+        <div class="layanan-card">
+            <div class="icon">📄</div>
+            <h3>Pengajuan Surat</h3>
+            <p>Ajukan surat keterangan domisili, usaha, atau SKTM langsung dari rumah Anda.</p>
+        </div>
+
+        <div class="layanan-card">
+            <div class="icon">⏳</div>
+            <h3>Status Surat</h3>
+            <p>Pantau proses verifikasi surat Anda oleh admin desa secara real-time.</p>
+        </div>
+
+        <div class="layanan-card">
+            <div class="icon">🗂️</div>
+            <h3>Arsip Digital</h3>
+            <p>Riwayat surat yang pernah diajukan tersimpan aman dan bisa diunduh kapan saja.</p>
+        </div>
+    </div>
+
+    <div class="kkn-container">
+        <div class="kkn-card-long">
+            <div class="kkn-logo-box">
+                <i class="fas fa-graduation-cap"></i>
+                <span>KKN KELOMPOK 7</span>
+            </div>
+            <div class="kkn-text">
+                <h4>Kerja Sama Bersama KKN Kelompok 7</h4>
+                <p>Website ini dikembangkan melalui inisiatif program <b>Kerja Kuliah Nyata (KKN) Mahasiswa Kelompok 7</b> sebagai wujud nyata pengabdian masyarakat dalam mengoptimalkan sistem administrasi dan pelayanan publik digital di Desa Karang Baru.</p>
+            </div>
+        </div>
+    </div>
+    </section>
+
+</body>
+</html>

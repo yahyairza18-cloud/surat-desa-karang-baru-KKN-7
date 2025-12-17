@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pendaftaran Sementara (Developer)</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .container { background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); width: 400px; }
+        h2 { text-align: center; color: #333; }
+        input[type="text"], input[type="password"], select { width: 100%; padding: 10px; margin: 8px 0 15px 0; display: inline-block; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background-color: #4CAF50; color: white; padding: 12px 20px; margin-top: 10px; border: none; border-radius: 4px; cursor: pointer; width: 100%; font-size: 16px; }
+        button:hover { background-color: #45a049; }
+        label { margin-top: 10px; display: block; font-weight: bold; }
+        p.warning { background-color: #f0f8ff; color: #0b5394; padding: 10px; border: 1px solid #a8dadc; border-radius: 4px; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Pendaftaran Akun (Mode Developer)</h2>
+        <p class="warning">Gunakan halaman ini HANYA untuk membuat akun Admin. Setelah selesai, HAPUS file ini.</p>
+        
+        <form action="proses_register_role.php" method="POST">
+            
+            <label for="nik">NIK (16 Digit Unik)</label>
+            <input type="text" id="nik" name="nik" required maxlength="16" placeholder="Masukkan NIK">
+            
+            <label for="nama_lengkap">Nama Lengkap</label>
+            <input type="text" id="nama_lengkap" name="nama_lengkap" required placeholder="Masukkan Nama Lengkap">
+            
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required placeholder="Masukkan Username">
+            
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required placeholder="Masukkan Password">
+            
+            <label for="role">Pilih Peran (Role)</label>
+            <select id="role" name="role" required>
+                <option value="masyarakat">Masyarakat</option>
+                <option value="admin">Admin</option>
+            </select>
+            
+            <button type="submit" name="register">Daftar Akun</button>
+        </form>
+        <p style="text-align: center; margin-top: 15px;"><a href="index.html">Kembali ke Login</a></p>
+    </div>
+</body>
+</html>
